@@ -6,9 +6,9 @@
 #include <errno.h>
 #include <unistd.h>
 #include <sys/socket.h>
-#include <netinet/in.h> // For sockaddr_in
-#include <arpa/inet.h>	// For htons
-#include <fcntl.h>		// For fcntl and O_NONBLOCK
+#include <netinet/in.h> 
+#include <arpa/inet.h>	
+#include <fcntl.h>		
 #include <sys/epoll.h>
 #include <vector>
 #include <map>
